@@ -18,6 +18,10 @@
   <img alt="OpenAI" src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white">
 </p>
 
+<p align="center">
+  <a href="https://carminedestefano.com/"><img alt="Read me on Medium" src="https://img.shields.io/badge/Medium-Read_my_stories-000000?style=for-the-badge&logo=medium&logoColor=white"></a>
+</p>
+
 ---
 
 ```python
