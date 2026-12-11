@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="cadeos: bridging code and culture" width="100%">
+  <img src="assets/banner.jpg" alt="cadeos" width="100%">
 </p>
 
 <h3 align="center">AI Engineer bridging code and culture.</h3>
@@ -15,6 +15,7 @@
   <img alt="IIIF" src="https://img.shields.io/badge/IIIF-2873AB?style=for-the-badge&logo=iiif&logoColor=white">
   <img alt="MCP" src="https://img.shields.io/badge/MCP-7ee0c3?style=for-the-badge&logoColor=0d1117">
   <img alt="Claude" src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white">
+  <img alt="OpenAI" src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white">
 </p>
 
 ---
