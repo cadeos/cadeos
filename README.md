@@ -37,6 +37,7 @@ Vision-language models meet medieval manuscripts, hieratic papyri and undecipher
 
 | Project | What it does |
 |---|---|
+| [**museo-egizio-unofficial**](https://github.com/cadeos/museo-egizio-unofficial) | Unofficial toolkit for the Museo Egizio open access catalogues: visitor demos, computer vision on papyri and hieratic signs, MCP connectors. |
 | [**apud**](https://github.com/cadeos/apud) | IIIF-grounded, citable vision for historical documents: region crops for VLMs, W3C annotations out. Python library + MCP server. |
 | [**apud-bench**](https://github.com/cadeos/apud-bench) | Benchmark of vision-language models on historical manuscripts: transcription, grounding and citation faithfulness. |
 | [**epistolae-graph**](https://github.com/cadeos/epistolae-graph) | What a sender-to-receiver graph of medieval women's letters misses, and what a model recovers by reading the bodies. |
